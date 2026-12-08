@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="referrer" content="no-referrer"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Caption picker · Venue review</title><link rel="icon" href="data:,"><link rel="stylesheet" href="/venue-caption-picker/style.css"><script defer src="/venue-caption-picker/common.js"></script><script defer src="/venue-caption-picker/app.js"></script></head>
+<body>
+<header><div class="mast"><a class="wordmark" href="#review"><span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Caption picker</a><nav aria-label="Workspace"><a href="#review" id="reviewLink">Review</a><a id="lineLink" hidden>Next lines</a><a href="#library" id="libraryLink">Library</a></nav><span id="progress"></span></div><progress id="bar" value="0" max="30" aria-label="Rounds reviewed"></progress></header>
+<main id="review" hidden>
+<div class="roundbar"><div><span class="eyebrow" id="round"></span><h1 id="brand"></h1></div><label class="jump">Jump to round<select id="jump" aria-label="Jump to round"></select></label></div>
+<div class="layout"><figure><div class="photomat" id="mat"><a id="photoLink" target="_blank" rel="noopener" aria-label="Open full photo"><img id="photo" alt=""></a></div><div id="slides" class="slides" hidden></div><figcaption><div><span class="eyebrow"><span id="format">Photo reference</span></span><h2 id="photoTitle"></h2></div><span class="file" id="filename"></span></figcaption><div id="context"></div></figure>
+<section class="ballot" aria-labelledby="question"><h2 id="question">Which opening line would you use?</h2><div id="choices"></div>
+<div class="secondary"><button id="none" aria-pressed="false">None of these</button><button class="textbtn" id="clear" hidden>Clear pick</button></div>
+<div id="captionPreview" hidden><h3>Caption in context</h3><small id="previewLabel">The opening line is your pick. The rest is a draft.</small><div id="previewText"></div></div>
+<label class="note" for="notes">Your note <small>optional</small></label><textarea id="notes" rows="2" maxlength="16000" placeholder="Which words would you keep or cut?"></textarea>
+<div class="actions"><button id="back">← Back</button><span id="save" role="status"></span><button id="next" class="primary">Next post →</button></div><button id="retry" hidden>Retry save</button></section></div>
+</main>
+<main id="library" hidden>
+<div class="roundbar"><div><span class="eyebrow">Caption picker</span><h1>Caption library</h1></div><a id="export" class="outline">Export JSON ↓</a></div>
+<p id="batchNav"></p><div class="filters"><label>Find a similar post<input type="search" id="search" placeholder="Try weekly line-up, brunch or live music"></label><label>Venue<select id="brandFilter"><option value="">All venues</option></select></label><label>Review status<select id="statusFilter"><option value="">All statuses</option><option value="selected">Picked by Paul</option><option value="none">None of these</option><option value="unanswered">Unanswered</option></select></label></div>
+<p class="count" id="count"></p><div id="results"></div></main>
+<p id="feedback" class="global" role="alert" hidden></p>
+</body></html>
